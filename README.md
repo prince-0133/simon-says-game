@@ -1,2 +1,0 @@
-# simon-says-game
-
